@@ -1,0 +1,81 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║          VENUXX DISCORD BOT DASHBOARD - AVVIO RAPIDO          ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+🚀 AVVIO VELOCE:
+
+   Fai doppio click su:  start_all.bat
+   
+   Questo avvierà automaticamente:
+   ✓ Backend API (porta 8001)
+   ✓ Frontend Dashboard (porta 3000)
+   
+   Il browser si aprirà su http://localhost:3000
+
+
+📋 FILE DISPONIBILI:
+
+   start_all.bat            → Avvia TUTTO (backend + frontend)
+   start_backend.bat        → Solo il backend API
+   start_frontend.bat       → Solo il frontend web
+   start_discord_bot.bat    → Solo bot Discord (terminale)
+   start_hazard.bat         → Solo Hazard nuker (terminale)
+
+
+📖 ISTRUZIONI COMPLETE:
+
+   Leggi il file: ISTRUZIONI_AVVIO.md
+   per la guida completa con tutti i dettagli
+
+
+🎮 COME USARE:
+
+   1. Avvia start_all.bat
+   2. Attendi che il browser si apra
+   3. Vedrai la dashboard con design terminale verde
+   4. Inserisci il tuo token Discord
+   5. Configura le impostazioni
+   6. Clicca "START BOT"
+   7. Nel server Discord usa il comando: !testata
+
+
+⚠️ IMPORTANTE:
+
+   - Assicurati di avere Python 3.8+ installato
+   - Assicurati di avere Node.js 16+ e Yarn installati
+   - Per ottenere un token Discord vai su:
+     https://discord.com/developers/applications
+
+
+💾 CONFIGURAZIONE:
+
+   I file .env sono già configurati nelle cartelle:
+   - /backend/.env
+   - /frontend/.env
+
+
+🎨 DESIGN:
+
+   L'interfaccia web ha un design terminale retro:
+   - Sfondo nero
+   - Testo verde fosforescente
+   - Effetti neon
+   - ASCII art
+
+
+📞 PROBLEMI?
+
+   Se qualcosa non funziona:
+   1. Controlla che Python sia installato: python --version
+   2. Controlla che Node.js sia installato: node --version
+   3. Controlla che Yarn sia installato: yarn --version
+   4. Leggi ISTRUZIONI_AVVIO.md per la risoluzione problemi
+
+
+════════════════════════════════════════════════════════════════
+
+Buon divertimento! 🎮
+
+Developed by VENUXX

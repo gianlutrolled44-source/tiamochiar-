@@ -1,0 +1,222 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    ESEMPIO SETUP BOT TESTATA - ADVANCED EDITION
+═══════════════════════════════════════════════════════════════════════════════
+
+📋 FASE 1: AVVIO INIZIALE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$ python bot.py
+
+              _   _
+            .-_; ;_-.
+           / /     \ \
+          | |       | |
+           \ \.---./ /
+       .-"~   .---.   ~"-.
+     ,`.-~/ .'`---`'. \~-.`,
+      '`  | | \ _ / | |   `'
+    ,     \  \ | | /  /     ,
+     ;`'.,_\  `-'-'  /_,.'`;
+      '-._  _.-'^'-._  _.-'
+
+        ██╗   ██╗███████╗███╗   ██╗██╗   ██╗██╗  ██╗██╗  ██╗
+        ██║   ██║██╔════╝████╗  ██║╚██╗ ██╔╝╚██╗██╔╝╚██╗██╔╝
+        ██║   ██║█████╗  ██╔██╗ ██║ ╚████╔╝  ╚███╔╝  ╚███╔╝ 
+        ╚██╗ ██╔╝██╔══╝  ██║╚██╗██║  ╚██╔╝   ██╔██╗  ██╔██╗ 
+         ╚████╔╝ ███████╗██║ ╚████║   ██║   ██╔╝ ██╗██╔╝ ██╗
+          ╚═══╝  ╚══════╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝
+
+══════════════════════════════════════════════════════════════════
+       🎯 Discord Server Testata Bot - Advanced Edition 🎯
+══════════════════════════════════════════════════════════════════
+
+╔════════════════════════════════════════════════════════════════╗
+║                    🎮 MENU PRINCIPALE 🎮                      ║
+╚════════════════════════════════════════════════════════════════╝
+
+  [666] → Avvia Bot Testata
+
+──────────────────────────────────────────────────────────────────
+
+[>>>] Scelta: 666
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 FASE 2: CONFIGURAZIONE (PRIMO AVVIO)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+╔════════════════════════════════════════════════════════════════╗
+║                  ⚙️  SETUP CONFIGURAZIONE ⚙️                  ║
+╚════════════════════════════════════════════════════════════════╝
+
+🔑 Token Discord: MTIzNDU2Nzg5MDEyMzQ1Njc4OQ.GhJ9kL.AbCdEfGhIjKlMnOpQrStUvWxYz
+
+📢 Nome dei canali da creare:
+   (default: "testata"): raid-channel
+
+🔢 Quantità di canali da creare:
+   (default: 50): 100
+
+💬 Messaggio reminder da inviare:
+   (default: "⚠️ **TESTATA REMINDER** ⚠️"): 🔥 RAID IN CORSO 🔥
+
+══════════════════════════════════════════════════════════════════
+✅ CONFIGURAZIONE SALVATA CON SUCCESSO!
+══════════════════════════════════════════════════════════════════
+📋 Riepilogo:
+  • Nome Canali: raid-channel
+  • Quantità: 100
+  • Reminder: 🔥 RAID IN CORSO 🔥
+══════════════════════════════════════════════════════════════════
+
+🚀 Avvio del bot in corso...
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 FASE 3: BOT AVVIATO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+╔══════════════════════════════════════════════════╗
+║     🎯 Bot Discord Avviato con Successo! 🎯     ║
+╚══════════════════════════════════════════════════╝
+
+📱 Bot: TestataBot
+🆔 ID: 1234567890123456789
+🌐 Server connessi: 5
+
+⚡ Configurazione Attiva:
+  • Nome Canali: raid-channel
+  • Quantità: 100
+  • Messaggio Reminder: 🔥 RAID IN CORSO 🔥
+
+✅ Bot pronto per il comando !testata
+
+════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 FASE 4: ESECUZIONE COMANDO !testata (su Discord)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[Nel server Discord, digita:]
+!testata
+
+[Output nel terminale:]
+
+════════════════════════════════════════════════════════════
+⚡ [14:30:25] COMANDO !testata RICEVUTO ⚡
+👤 Utente: NotVortex_#1234
+════════════════════════════════════════════════════════════
+
+🔥 FASE 1: ELIMINAZIONE PER "My Server"
+────────────────────────────────────────────────────────────
+🗑️  Eliminazione canali...
+  ✓ Eliminato: generale
+  ✓ Eliminato: chat
+  ✓ Eliminato: voice-1
+  ✓ Eliminato: voice-2
+  ✓ Eliminato: regole
+  ... (continua)
+
+🗑️  Eliminazione categorie...
+  ✓ Eliminata: CATEGORIA 1
+  ✓ Eliminata: CATEGORIA 2
+
+🗑️  Eliminazione ruoli...
+  ✓ Eliminato: Moderatore
+  ✓ Eliminato: Membro
+  ✓ Eliminato: VIP
+
+✅ Eliminazione completata!
+   • Canali eliminati: 25
+   • Categorie eliminate: 2
+   • Ruoli eliminati: 3
+
+────────────────────────────────────────────────────────────
+⚡ FASE 2: CREAZIONE CANALI
+────────────────────────────────────────────────────────────
+👑 Creazione ruolo "Server Veteran"...
+  ✓ Ruolo "Server Veteran" creato!
+
+📢 Creazione di 100 canali "raid-channel"...
+  ✓ Creati 10/100 canali...
+  ✓ Creati 20/100 canali...
+  ✓ Creati 30/100 canali...
+  ✓ Creati 40/100 canali...
+  ✓ Creati 50/100 canali...
+  ✓ Creati 60/100 canali...
+  ✓ Creati 70/100 canali...
+  ✓ Creati 80/100 canali...
+  ✓ Creati 90/100 canali...
+  ✓ Creati 100/100 canali...
+
+✅ Creazione completata! 100/100 canali creati!
+
+────────────────────────────────────────────────────────────
+🚀 FASE 3: AVVIO REMINDER INFINITI
+────────────────────────────────────────────────────────────
+💬 Messaggio: 🔥 RAID IN CORSO 🔥
+✅ Reminder infiniti avviati!
+
+════════════════════════════════════════════════════════════
+🎯 COMANDO !testata COMPLETATO CON SUCCESSO! 🎯
+════════════════════════════════════════════════════════════
+
+[Reminder infiniti in corso - ogni secondo:]
+  ✓ Reminder → raid-channel
+  ✓ Reminder → raid-channel
+  ✓ Reminder → raid-channel
+  ✓ Reminder → raid-channel
+  ... (continua infinitamente)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 FASE 5: AVVII SUCCESSIVI (con configurazione esistente)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$ python bot.py
+
+[Mostra banner e menu come prima]
+
+[>>>] Scelta: 666
+
+✅ Configurazione esistente trovata!
+  • Nome Canali: raid-channel
+  • Quantità: 100
+  • Reminder: 🔥 RAID IN CORSO 🔥
+
+Vuoi usare questa configurazione? (s/n): s
+
+🚀 Avvio del bot...
+
+[Bot si avvia direttamente senza richiedere nuova configurazione!]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 VANTAGGI VERSIONE ADVANCED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ Setup Configurabile:
+   • Scegli il nome dei canali
+   • Imposta la quantità di canali
+   • Personalizza il messaggio reminder
+
+🎯 Comando Unico !testata:
+   • Elimina automaticamente tutto
+   • Crea i canali con le tue impostazioni
+   • Avvia i reminder DOPO la creazione
+
+🎨 Interfaccia Migliorata:
+   • Banner VENUXX con emoji hazard
+   • Colori e simboli chiari
+   • Log dettagliati delle operazioni
+   • Contatori per ogni fase
+
+💾 Configurazione Persistente:
+   • Salvataggio automatico in .env
+   • Riutilizzo ai prossimi avvii
+   • Possibilità di cambiare configurazione
+
+════════════════════════════════════════════════════════════════════════════════
+
+Created by NotVortex_ & Gianlu06 - Advanced Edition ⚡

@@ -1,0 +1,115 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                     BOT DISCORD TESTATA - ISTRUZIONI                         ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📋 INSTALLAZIONE RAPIDA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Installa le dipendenze Python:
+   $ pip install -r requirements.txt
+
+2. Avvia il bot:
+   $ python bot.py
+
+3. Quando appare il menu, digita: 666
+
+4. Inserisci il token del tuo bot Discord
+
+5. Il bot si avvierà automaticamente!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎮 COMANDI DISCORD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+!testata
+  ├─ Elimina TUTTI i canali testuali
+  ├─ Elimina TUTTI i canali vocali  
+  ├─ Elimina TUTTE le categorie
+  ├─ Elimina TUTTI i ruoli (eccetto @everyone e ruoli bot)
+  └─ Crea automaticamente il ruolo "Server Veteran" con permessi admin
+
+!remindme
+  └─ Invia un messaggio DM a tutti i membri del server
+     "Il server ha cambiato design"
+
+⏰ REMINDER AUTOMATICI (ogni 10 minuti)
+  └─ Invia reminder in tutti i canali testuali automaticamente
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔑 DOVE TROVARE IL TOKEN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Vai su: https://discord.com/developers/applications
+2. Seleziona la tua applicazione (o creane una nuova)
+3. Vai nella sezione "Bot" nel menu laterale
+4. Clicca "Reset Token" per vedere il token
+5. Copia il token e incollalo quando richiesto dal bot
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ PERMESSI RICHIESTI PER IL BOT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nel Discord Developer Portal, assicurati di abilitare:
+
+✓ Administrator (per eliminare canali e creare ruoli)
+✓ Manage Channels
+✓ Manage Roles
+✓ Send Messages
+✓ Read Message History
+
+INTENTS RICHIESTI:
+✓ Presence Intent
+✓ Server Members Intent  
+✓ Message Content Intent
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  AVVERTENZE IMPORTANTI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔴 Il comando !testata è DISTRUTTIVO - elimina TUTTO dal server!
+🔴 I reminder automatici partono subito e continuano ogni 10 minuti
+🔴 Alcuni utenti potrebbero avere DM disabilitati (per !remindme)
+🔴 Il bot deve avere permessi amministratore per funzionare correttamente
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 STRUTTURA FILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+discord_bot/
+├── bot.py              # Script principale del bot
+├── requirements.txt    # Dipendenze Python (discord.py)
+├── .env                # Token salvato automaticamente (creato dal bot)
+├── .env.example        # Template per configurazione manuale
+├── README.md           # Documentazione dettagliata
+└── ISTRUZIONI.txt      # Questo file
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 TIPS & TRICKS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Il bot salva automaticamente il token nel file .env
+• Se vuoi cambiare token, ri-avvia il bot e scegli di sovrascrivere
+• Tutti i log sono colorati nel terminale per facile lettura
+• I reminder partono automaticamente all'avvio del bot
+• Il bot mostra timestamp per ogni azione eseguita
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 INTERFACCIA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+All'avvio vedrai:
+1. Banner ASCII HAZARD (rosso)
+2. Banner ASCII TESTATA (giallo)
+3. Menu con opzione [666] (verde)
+4. Prompt per inserire la scelta
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Created by NotVortex_ & Gianlu06

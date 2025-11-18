@@ -1,0 +1,112 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║                      📁 INDICE FILE PROGETTO                          ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+🚀 FILE DI AVVIO (CLICCA QUI):
+═══════════════════════════════════════════════════════════════════════
+
+   Windows (.bat):
+   ---------------
+   ✅ start_all.bat              → Avvia TUTTO (consigliato!)
+   📦 start_backend.bat          → Solo backend API
+   🎨 start_frontend.bat         → Solo frontend web
+   🤖 start_discord_bot.bat      → Bot Discord standalone
+   ⚠️  start_hazard.bat           → Hazard nuker standalone
+   🔍 check_requirements.bat     → Verifica prerequisiti
+
+   Linux/Mac (.sh):
+   ----------------
+   ✅ start_all.sh               → Avvia TUTTO (chmod +x prima!)
+   📦 start_backend.sh           → Solo backend API
+   🎨 start_frontend.sh          → Solo frontend web
+
+═══════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTAZIONE:
+═══════════════════════════════════════════════════════════════════════
+
+   📖 START_HERE.txt            → ⭐ INIZIA DA QUI!
+   📄 LEGGIMI.txt               → Guida rapida in italiano
+   📄 ISTRUZIONI_AVVIO.md       → Guida completa dettagliata
+   📄 COMPLETATO.txt            → Riepilogo progetto completo
+   📄 INDEX.txt                 → Questo file
+
+═══════════════════════════════════════════════════════════════════════
+
+📁 CARTELLE PRINCIPALI:
+═══════════════════════════════════════════════════════════════════════
+
+   backend/
+   ├── server.py                → FastAPI server principale
+   ├── discord_bot_service.py   → Servizio bot Discord
+   ├── hazard_service.py        → Servizio Hazard operations
+   ├── requirements.txt         → Dipendenze Python
+   └── .env                     → Configurazione backend
+
+   frontend/
+   ├── src/
+   │   ├── App.js              → Dashboard React principale
+   │   ├── App.css             → Stili terminale verde
+   │   ├── index.js            → Entry point React
+   │   └── index.css           → Stili globali
+   ├── public/
+   │   └── index.html          → HTML base
+   ├── package.json            → Dipendenze Node.js
+   └── .env                    → Configurazione frontend
+
+   discord_bot/
+   ├── bot.py                  → Bot Discord con comando !testata
+   ├── Hazard.py               → Hazard nuker tool
+   ├── requirements.txt        → Dipendenze Discord bot
+   └── util/                   → Utility functions
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 QUICK START (3 PASSI):
+═══════════════════════════════════════════════════════════════════════
+
+   1️⃣  Verifica prerequisiti:
+       → Windows: doppio click su check_requirements.bat
+       → Linux/Mac: python --version && node --version && yarn --version
+
+   2️⃣  Avvia applicazione:
+       → Windows: doppio click su start_all.bat
+       → Linux/Mac: ./start_all.sh
+
+   3️⃣  Apri browser:
+       → http://localhost:3000
+
+═══════════════════════════════════════════════════════════════════════
+
+🌐 URL SERVIZI:
+═══════════════════════════════════════════════════════════════════════
+
+   Frontend Dashboard:    http://localhost:3000
+   Backend API:           http://localhost:8001
+   API Documentation:     http://localhost:8001/docs
+   MongoDB:               mongodb://localhost:27017
+
+═══════════════════════════════════════════════════════════════════════
+
+🎨 DESIGN:
+═══════════════════════════════════════════════════════════════════════
+
+   Il frontend ha un design TERMINALE RETRO:
+   - Sfondo nero (#000000)
+   - Testo verde fosforescente (#00ff00)
+   - Font monospace (Courier New)
+   - Effetti glow/neon
+   - ASCII art header VENUXX
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ TUTTO È PRONTO!
+═══════════════════════════════════════════════════════════════════════
+
+   Se non sai da dove iniziare, leggi: START_HERE.txt
+
+═══════════════════════════════════════════════════════════════════════
+
+© VENUXX Discord Bot Dashboard

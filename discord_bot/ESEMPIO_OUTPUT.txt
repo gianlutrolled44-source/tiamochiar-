@@ -1,0 +1,146 @@
+═══════════════════════════════════════════════════════════════════════════════
+                        ESEMPIO OUTPUT DEL BOT
+═══════════════════════════════════════════════════════════════════════════════
+
+1. MENU INIZIALE (quando avvii python bot.py)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+                                                       _   _
+                                                    .-_; ;_-.
+                                                   / /     \ \
+                                                  | |       | |
+                                                   \ \.---./ /
+                    ██╗  ██╗ █████╗ ███████╗ █████╗ ██████╗ ██████╗               .-"~   .---.   ~"-.
+                    ██║  ██║██╔══██╗╚══███╔╝██╔══██╗██╔══██╗██╔══██╗            ,`.-~/ .'`---`'. \~-.`,
+                    ███████║███████║  ███╔╝ ███████║██████╔╝██║  ██║             '`  | | \ _ / | |   `'
+                    ██╔══██║██╔══██║ ███╔╝  ██╔══██║██╔══██╗██║  ██║           ,     \  \ | | /  /     ,
+> Created by NotVortex_ & Gianlu06     ██║  ██║██║  ██║███████╗██║  ██║██║  ██║██████╔╝            ;`'.,_\  `-'-'  /_,.'`;
+                    ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝              '-._  _.-'^'-._  _.-'
+
+
+    ████████╗███████╗███████╗████████╗ █████╗ ████████╗ █████╗ 
+    ╚══██╔══╝██╔════╝██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██╔══██╗
+       ██║   █████╗  ███████╗   ██║   ███████║   ██║   ███████║
+       ██║   ██╔══╝  ╚════██║   ██║   ██╔══██║   ██║   ██╔══██║
+       ██║   ███████╗███████║   ██║   ██║  ██║   ██║   ██║  ██║
+       ╚═╝   ╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝
+
+────────────────────────────────────────────────────────────────────────────────
+[666] Testata
+────────────────────────────────────────────────────────────────────────────────
+
+[>>>] Choice: _
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. DOPO AVER INSERITO 666
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[>>>] Choice: 666
+
+═══════════════════════════════════════
+       CONFIGURAZIONE BOT DISCORD      
+═══════════════════════════════════════
+
+Inserisci il token del bot Discord:
+(Lo puoi trovare su: https://discord.com/developers/applications)
+
+Token: MTIzNDU2Nzg5MDEyMzQ1Njc4OQ.GhJ9kL.AbCdEfGhIjKlMnOpQrStUvWxYz123456789
+
+✓ Token salvato con successo in .env
+
+✓ Configurazione completata!
+Avvio del bot in corso...
+
+╔═══════════════════════════════════════╗
+║      AVVIO BOT DISCORD IN CORSO...    ║
+╚═══════════════════════════════════════╝
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. BOT AVVIATO CON SUCCESSO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+╔═══════════════════════════════════════╗
+║   Bot Discord Avviato con Successo   ║
+╚═══════════════════════════════════════╝
+Bot: TestataBot
+ID: 1234567890123456789
+Server connessi: 3
+Comandi disponibili:
+  - !testata (elimina canali, categorie e ruoli)
+  - !remindme (invia messaggio a tutti i membri)
+Bot pronto per ricevere comandi!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. ESEMPIO ESECUZIONE !testata
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[14:23:45] Comando !testata ricevuto da NotVortex_
+Inizio eliminazione per il server: My Server
+Eliminazione canali...
+  ✓ Eliminato canale: generale
+  ✓ Eliminato canale: chat
+  ✓ Eliminato canale: voice-1
+  ✓ Eliminato canale: voice-2
+Eliminazione categorie...
+  ✓ Eliminata categoria: CATEGORIA 1
+  ✓ Eliminata categoria: CATEGORIA 2
+Eliminazione ruoli...
+  ✓ Eliminato ruolo: Moderatore
+  ✓ Eliminato ruolo: Membro
+Creazione ruolo Server Veteran...
+  ✓ Ruolo "Server Veteran" creato con permessi amministratore!
+[14:24:12] Comando !testata completato!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5. ESEMPIO ESECUZIONE !remindme
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[14:25:30] Comando !remindme ricevuto da NotVortex_
+Invio messaggi a 45 membri...
+  ✓ Messaggio inviato a: User1
+  ✓ Messaggio inviato a: User2
+  ✓ Messaggio inviato a: User3
+  ⚠ Impossibile inviare a User4 (DM chiusi)
+  ✓ Messaggio inviato a: User5
+  ...
+[14:27:15] Comando !remindme completato! Successo: 42, Falliti: 3
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6. REMINDER AUTOMATICI (ogni 10 minuti)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[14:30:00] Invio reminder automatici...
+  ✓ Reminder inviato in: generale (My Server)
+  ✓ Reminder inviato in: chat (My Server)
+  ✓ Reminder inviato in: annunci (Another Server)
+[14:30:05] Reminder completati
+
+[14:40:00] Invio reminder automatici...
+  ✓ Reminder inviato in: generale (My Server)
+  ✓ Reminder inviato in: chat (My Server)
+  ✓ Reminder inviato in: annunci (Another Server)
+[14:40:05] Reminder completati
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+LEGENDA COLORI NEL TERMINALE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🟢 VERDE  = Successo, conferme, operazioni completate
+🔴 ROSSO  = Errori, operazioni distruttive
+🟡 GIALLO = Avvisi, warning, informazioni importanti
+🔵 BLU    = Informazioni generali, log
+
+═══════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,1630 @@
+========================================
+   AVVIO BACKEND - Discord Bot API
+========================================
+
+Installazione dipendenze Python...
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: aiohappyeyeballs==2.6.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 1)) (2.6.1)
+Requirement already satisfied: aiohttp==3.13.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 2)) (3.13.2)
+Requirement already satisfied: aiosignal==1.4.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 3)) (1.4.0)
+Requirement already satisfied: annotated-types==0.7.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 4)) (0.7.0)
+Requirement already satisfied: anyio==4.11.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 5)) (4.11.0)
+Requirement already satisfied: attrs==25.4.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 6)) (25.4.0)
+Requirement already satisfied: bcrypt==4.1.3 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 7)) (4.1.3)
+Requirement already satisfied: beautifulsoup4==4.14.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 8)) (4.14.2)
+Requirement already satisfied: black==25.9.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 9)) (25.9.0)
+Requirement already satisfied: boto3==1.40.67 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 10)) (1.40.67)
+Requirement already satisfied: botocore==1.40.67 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 11)) (1.40.67)
+Requirement already satisfied: certifi==2025.10.5 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 12)) (2025.10.5)
+Requirement already satisfied: cffi==2.0.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 13)) (2.0.0)
+Requirement already satisfied: charset-normalizer==3.4.4 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 14)) (3.4.4)
+Requirement already satisfied: click==8.3.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 15)) (8.3.0)
+Requirement already satisfied: colorama==0.4.6 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 16)) (0.4.6)
+Requirement already satisfied: cryptography==46.0.3 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 17)) (46.0.3)
+Requirement already satisfied: discord.py==2.6.4 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 18)) (2.6.4)
+Requirement already satisfied: dnspython==2.8.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 19)) (2.8.0)
+Requirement already satisfied: ecdsa==0.19.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 20)) (0.19.1)
+Requirement already satisfied: email-validator==2.3.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 21)) (2.3.0)
+Requirement already satisfied: fastapi==0.110.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 22)) (0.110.1)
+Requirement already satisfied: flake8==7.3.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 23)) (7.3.0)
+Requirement already satisfied: frozenlist==1.8.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 24)) (1.8.0)
+Requirement already satisfied: h11==0.16.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 25)) (0.16.0)
+Requirement already satisfied: idna==3.11 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 26)) (3.11)
+Requirement already satisfied: iniconfig==2.3.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 27)) (2.3.0)
+Requirement already satisfied: isort==7.0.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 28)) (7.0.0)
+Requirement already satisfied: jmespath==1.0.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 29)) (1.0.1)
+Requirement already satisfied: jq==1.10.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 30)) (1.10.0)
+Requirement already satisfied: markdown-it-py==4.0.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 31)) (4.0.0)
+Requirement already satisfied: mccabe==0.7.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 32)) (0.7.0)
+Requirement already satisfied: mdurl==0.1.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 33)) (0.1.2)
+Requirement already satisfied: motor==3.3.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 34)) (3.3.1)
+Requirement already satisfied: multidict==6.7.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 35)) (6.7.0)
+Requirement already satisfied: mypy==1.18.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 36)) (1.18.2)
+Requirement already satisfied: mypy_extensions==1.1.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 37)) (1.1.0)
+Requirement already satisfied: numpy==2.3.4 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 38)) (2.3.4)
+Requirement already satisfied: oauthlib==3.3.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 39)) (3.3.1)
+Requirement already satisfied: packaging==25.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 40)) (25.0)
+Requirement already satisfied: pandas==2.3.3 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 41)) (2.3.3)
+Requirement already satisfied: passlib==1.7.4 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 42)) (1.7.4)
+Requirement already satisfied: pathspec==0.12.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 43)) (0.12.1)
+Requirement already satisfied: platformdirs==4.5.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 44)) (4.5.0)
+Requirement already satisfied: pluggy==1.6.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 45)) (1.6.0)
+Requirement already satisfied: propcache==0.4.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 46)) (0.4.1)
+Requirement already satisfied: pyasn1==0.6.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 47)) (0.6.1)
+Requirement already satisfied: pycodestyle==2.14.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 48)) (2.14.0)
+Requirement already satisfied: pycparser==2.23 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 49)) (2.23)
+Requirement already satisfied: pydantic==2.12.4 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 50)) (2.12.4)
+Requirement already satisfied: pydantic_core==2.41.5 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 51)) (2.41.5)
+Requirement already satisfied: pyflakes==3.4.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 52)) (3.4.0)
+Requirement already satisfied: Pygments==2.19.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 53)) (2.19.2)
+Requirement already satisfied: PyJWT==2.10.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 54)) (2.10.1)
+Requirement already satisfied: pymongo==4.5.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 55)) (4.5.0)
+Requirement already satisfied: pytest==8.4.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 56)) (8.4.2)
+Requirement already satisfied: python-dateutil==2.9.0.post0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 57)) (2.9.0.post0)
+Requirement already satisfied: python-dotenv==1.2.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 58)) (1.2.1)
+Requirement already satisfied: python-jose==3.5.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 59)) (3.5.0)
+Requirement already satisfied: python-multipart==0.0.20 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 60)) (0.0.20)
+Requirement already satisfied: pytokens==0.3.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 61)) (0.3.0)
+Requirement already satisfied: pytz==2025.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 62)) (2025.2)
+Requirement already satisfied: requests==2.32.5 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 63)) (2.32.5)
+Requirement already satisfied: requests-oauthlib==2.0.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 64)) (2.0.0)
+Requirement already satisfied: rich==14.2.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 65)) (14.2.0)
+Requirement already satisfied: rsa==4.9.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 66)) (4.9.1)
+Requirement already satisfied: s3transfer==0.14.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 67)) (0.14.0)
+Requirement already satisfied: s5cmd==0.2.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 68)) (0.2.0)
+Requirement already satisfied: shellingham==1.5.4 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 69)) (1.5.4)
+Requirement already satisfied: six==1.17.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 70)) (1.17.0)
+Requirement already satisfied: sniffio==1.3.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 71)) (1.3.1)
+Requirement already satisfied: soupsieve==2.8 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 72)) (2.8)
+Requirement already satisfied: starlette==0.37.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 73)) (0.37.2)
+Requirement already satisfied: typer==0.20.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 74)) (0.20.0)
+Requirement already satisfied: typing-inspection==0.4.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 75)) (0.4.2)
+Requirement already satisfied: typing_extensions==4.15.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 76)) (4.15.0)
+Requirement already satisfied: tzdata==2025.2 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 77)) (2025.2)
+Requirement already satisfied: urllib3==2.5.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 78)) (2.5.0)
+Requirement already satisfied: uvicorn==0.25.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 79)) (0.25.0)
+Requirement already satisfied: watchfiles==1.1.1 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 80)) (1.1.1)
+Requirement already satisfied: yarl==1.22.0 in c:\users\windows\appdata\roaming\python\python311\site-packages (from -r requirements.txt (line 81)) (1.22.0)
+
+Avvio server FastAPI sulla porta 8001...
+
+←[32mINFO←[0m:     Will watch for changes in these directories: ['C:\\Users\\windows\\Desktop\\Venyx Raid\\V10\\backend']
+←[32mINFO←[0m:     Uvicorn running on ←[1mhttp://127.0.0.1:8001←[0m (Press CTRL+C to quit)
+←[32mINFO←[0m:     Started reloader process [←[36m←[1m8124←[0m] using ←[36m←[1mWatchFiles←[0m
+←[32mINFO←[0m:     Started server process [←[36m11116←[0m]
+←[32mINFO←[0m:     Waiting for application startup.
+←[32mINFO←[0m:     Application startup complete.
+←[32mINFO←[0m:     None:0 - "←[1mGET /favicon.ico HTTP/1.1←[0m" ←[31m404 Not Found←[0m
+←[32mINFO←[0m:     127.0.0.1:62761 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62761 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62761 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62765 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62766 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62785 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62789 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62762 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62760 - "←[1mGET /api/logs/operations?limit=20 HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 388, in get_operation_logs
+    logs = await db.operation_logs.find({}, {"_id": 0}).sort("timestamp", -1).limit(limit).to_list(limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\motor\core.py", line 1657, in _to_list
+    result = get_more_result.result()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\cursor.py", line 1153, in _refresh
+    self.__session = self.__collection.database.client._ensure_session()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62794 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62795 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62795 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62766 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62784 - "←[1mGET /api/logs/operations?limit=20 HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 388, in get_operation_logs
+    logs = await db.operation_logs.find({}, {"_id": 0}).sort("timestamp", -1).limit(limit).to_list(limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\motor\core.py", line 1657, in _to_list
+    result = get_more_result.result()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\cursor.py", line 1153, in _refresh
+    self.__session = self.__collection.database.client._ensure_session()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62812 - "←[1mOPTIONS /api/hazard/spam-create-servers HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62814 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62785 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62818 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62789 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62822 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62794 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62824 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62795 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62830 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62812 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62814 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62818 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62843 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62822 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62848 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62824 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62850 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62830 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62856 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62838 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62839 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62863 - "←[1mPOST /api/hazard/spam-create-servers HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62863 - "←[1mPOST /api/hazard/spam-create-servers HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62843 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62870 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62870 - "←[1mGET /api/hazard/operation/spam_servers_1763395241.95767 HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62870 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62848 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62874 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62874 - "←[1mGET /api/hazard/operation/spam_servers_1763395241.95767 HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62850 - "←[1mGET /api/dashboard/stats HTTP/1.1←[0m" ←[91m500 Internal Server Error←[0m
+←[31mERROR←[0m:    Exception in ASGI application
+Traceback (most recent call last):
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\protocols\http\httptools_impl.py", line 426, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\uvicorn\middleware\proxy_headers.py", line 84, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\applications.py", line 1054, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\applications.py", line 123, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 186, in __call__
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\cors.py", line 148, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\fastapi\routing.py", line 191, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 503, in get_dashboard_stats
+    operation_stats = await get_operation_stats()
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\Desktop\Venyx Raid\V10\backend\main.py", line 397, in get_operation_stats
+    total = await db.operation_logs.count_documents({})
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1915, in count_documents
+    return self._retryable_non_cursor_read(_cmd, session)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\collection.py", line 1924, in _retryable_non_cursor_read
+    with client._tmp_session(session) as s:
+  File "C:\Program Files\Python311\Lib\contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1885, in _tmp_session
+    s = self._ensure_session(session)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1868, in _ensure_session
+    return self.__start_session(True, causal_consistency=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\mongo_client.py", line 1811, in __start_session
+    self._topology._check_implicit_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 583, in _check_implicit_session_support
+    self._check_session_support()
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 599, in _check_session_support
+    self._select_servers_loop(
+  File "C:\Users\windows\AppData\Roaming\Python\Python311\site-packages\pymongo\topology.py", line 269, in _select_servers_loop
+    raise ServerSelectionTimeoutError(
+pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione, Timeout: 30s, Topology Description: <TopologyDescription id: 691b45f8f5b7627b088778b8, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [WinError 10061] Impossibile stabilire la connessione. Rifiuto persistente del computer di destinazione')>]>
+←[32mINFO←[0m:     127.0.0.1:62876 - "←[1mGET /api/bot/status HTTP/1.1←[0m" ←[32m200 OK←[0m
+←[32mINFO←[0m:     127.0.0.1:62876 - "←[1mGET /api/hazard/operation/spam_servers_1763395241.95767 HTTP/1.1←[0m" ←[32m200 OK←[0m
